@@ -3,7 +3,7 @@
 
 package:
   name: r-terrainmeshr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 0d905ed7400daa17e78dbce488b336c84cb0de629db94fa86fcc0013560ed26b
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
